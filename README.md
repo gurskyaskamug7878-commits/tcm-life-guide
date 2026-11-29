@@ -1,3 +1,7 @@
+> **📢 新版已迁移：青禾中医科普网站 → https://qingtang-bufhb99t.manus.space**
+>
+> 本仓库保留作为代码与更新记录存档；最新在线版请访问上方新链接。（3D 技术原型尚未发布）
+>
 # 知常中医 (ZhiChang TCM Guide) · 现代人一看就懂的中医生活与功法指南
 
 <p align="center">
